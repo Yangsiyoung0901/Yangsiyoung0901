@@ -44,7 +44,7 @@ Unreal Blueprint로 물리 상호작용과 UI를 개발하고, 여러 VR 콘텐�
 
 ### 01. 농업 수확 로봇 시스템
 
-[매니팜(ManyFarm) 팀 GitHub 저장소](https://github.com/Robot3FinalProject/main) · 비공개 저장소 (접근 권한 필요)
+[매니팜(ManyFarm) 팀 GitHub 저장소](https://github.com/Robot3FinalProject/main)
 
 **스마트팜 로봇 시뮬레이션 구축 및 시스템 통합** · `2026.09–2026.11` · `7인 교육 프로젝트`
 
